@@ -1,4 +1,3 @@
-
 <p align="right">
   <img src="https://komarev.com/ghpvc/?username=coluccigiovanni16&color=0e75b6&style=flat-square&label=Profile+Views" alt="Profile Views" />
 </p>
@@ -7,73 +6,113 @@
 
 # I'm 👨‍💻 Giovanni Colucci
 
-### 🚀 Senior Cloud Engineer @ [Deloitte Digital](https://www.deloittedigital.com)
+### 🚀 Salesforce Architect @ [SOCOTEC](https://www.socotec.com) | Security & DevOps
 
-🔭 Delivering cutting-edge **Salesforce Industries (Vlocity)** solutions across global markets  
-🌍 Passionate about **Communications, Media, and Technology (CMT)** innovation  
-🤖 Exploring **Salesforce AI (Einstein AI, Prompt Builder, Data Cloud)** integrations  
-💬 Let's talk: **Salesforce CPQ/EPC**, **OmniStudio**, **Agile DevOps**, **Cloud Architecture**  
-🌱 Constantly growing in **TM Forum APIs**, **Advanced Salesforce AI**, and **Cloud Best Practices**  
-⚡ Fun Fact: Worked across **Europe**, **Africa**, and **Australia** — blending **business strategy** with **tech disruption**
+**Salesforce Architect | Identity & Access Management | DevOps**
 
-🎓 MSc from Politecnico di Milano | ENSICAEN | Università degli Studi di Salerno  
-🗣️ Languages: Italian 🇮🇹 | English 🇬🇧 | French 🇫🇷
+Salesforce Architect at **SOCOTEC** and **Salesforce Certified Application Architect** specializing in **Field Service**, **Sales Cloud**, **Experience Cloud**, and **identity/access security**.  
+I build end-to-end Salesforce CI/CD pipelines from scratch (with full Jira lifecycle integration), independently manage **Docker VPS** infrastructure running **Grafana** and **SonarQube**, and solve root-cause issues with **Python**, **JavaScript**, and **AI workflows**.
+
+- 📉 Reduced weekly support tickets from **20 to 5 (−75%)** via org auditing, code cleanup, unused metadata removal, automation, and logic fixes
+- 🔐 Specializing in **SSO**, **Just-in-Time (JIT) provisioning**, **Okta**, and hardened **Salesforce Security**
+- ⚙️ DevOps & governance: **GitLab CI/CD**, **Bitbucket Pipelines**, **Jenkins**, **GitHub Actions**, **Azure DevOps**, **SonarQube**, **Jira API**, **RACI**
+- 🌍 Delivered enterprise programs across **Europe**, **Middle East**, **Africa**, and **Australia**
+
+📊 **6+ Years Experience** &nbsp;·&nbsp; 🏅 **29 Professional Credentials** &nbsp;·&nbsp; 🏗️ **10+ Enterprise Projects**
+
+🎓 **Politecnico di Milano** — Master Universitario di 2° livello (110/110) | **ENSICAEN** (Erasmus+, France)  
+🗣️ Languages: Italian 🇮🇹 | English 🇬🇧 | French 🇫🇷  
+📍 Based in Italy (Naples / Avellino) · Working across EMEA
 
 ---
 
 ## 🌐 Connect with Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/coluccigiovanni16" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.coluccigiovanni.com/?lang=it" target="_blank"><img src="https://img.shields.io/badge/-Portfolio-00A1E0?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/coluccigiovanni16" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.salesforce.com/trailblazer/gcolucci16" target="_blank"><img src="https://img.shields.io/badge/-Trailhead-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/></a>
+  <a href="https://www.credly.com/users/coluccigiovanni16" target="_blank"><img src="https://img.shields.io/badge/-Credly-FF6F00?style=for-the-badge&logo=credly&logoColor=white"/></a>
   <a href="https://medium.com/@coluccigiovanni16" target="_blank"><img src="https://img.shields.io/badge/-Medium-black?style=for-the-badge&logo=medium&logoColor=white"/></a>
   <a href="https://stackoverflow.com/users/30377686" target="_blank"><img src="https://img.shields.io/badge/-StackOverflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white"/></a>
   <a href="mailto:coluccigiovanni16@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
+<p align="center">
+  <a href="https://www.coluccigiovanni.com/salesforce-consulting">💼 Salesforce Consulting</a> &nbsp;·&nbsp;
+  <a href="https://www.coluccigiovanni.com/resume/Giovanni_Colucci_CV.pdf">📄 Download CV</a> &nbsp;·&nbsp;
+  <a href="https://www.coluccigiovanni.com/contact">✉️ Contact Page</a>
+</p>
+
 ---
 
-# 🌟 My Salesforce Universe
+# 🌟 Certifications & Trailhead
 
-🏆 **Trailhead Profile**:  
+🏆 **Four Star Ranger · Agentblazer Legend 2026** — `454 badges` · `38 Superbadges` · `307,350 points`
+
 [![Salesforce Trailblazer](https://img.shields.io/badge/Trailblazer_Profile-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/gcolucci16)
+[![Credly Certifications](https://img.shields.io/badge/Credly_Badges-FF6F00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/coluccigiovanni16)
 
-🎖️ **Credly Certifications**:  
-[![Credly Certifications](https://img.shields.io/badge/Credly_Badges-FF6F00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/giovanni-colucci.a156dd50)
+**29 Professional Credentials** across **Salesforce (25)**, **AWS (2)**, and **Scrum.org (2)**:
+- **Architect**: Application Architect, Platform Data Architect, Sharing and Visibility Architect
+- **AI & Data**: Agentforce Specialist, Data 360 Consultant, Agentforce Sales / Field Service & Operations / Service Consultants, Accredited Agentforce Communications & Health, Einstein Prediction Builder
+- **Developer & Platform**: Platform Developer I & II, JavaScript Developer, OmniStudio Developer & Consultant, Industries CPQ Developer, Platform Admin I & II, App Builder, Experience Cloud Consultant, Business Analyst, Platform Foundations, Media Cloud, Process Automation
+- **Cloud & Agile**: AWS Cloud Practitioner, AWS AI Practitioner, Professional Scrum Master™ I (PSM I), Professional Scrum Developer™ I (PSD I)
 
 ---
 
-# 🛠️ My Salesforce Tech Stack
+# 🏗️ Featured Case Studies
 
-### 🚀 Salesforce & Vlocity
+| Project | Role | Period | Key Impact |
+| :--- | :--- | :--- | :--- |
+| **Fondo Pensioni Sicilia** (MLPS) | Team Leader | 2025 – 2026 | `−60%` manual work · `99%` email errors recovered · `100%` deploy automation |
+| **Qiddya** (Saudi Arabia) | Delivery Manager | 2026 – Present | `9`-stage Dynamics 365 GitLab CI/CD · `3` security layers · `0` manual steps |
+| **NEOM** (Middle East) | Tech Lead → Tech Architect | 2023 – 2025 | `15+` systems integrated · `40+` custom LWC · `50+` team size |
+| **MultiChoice** (South Africa) | Consultant | 2022 – 2023 | `−40%` processing time · `20M+` subscribers · `99.9%` uptime |
+| **Foxtel** (Australia) | Analyst | 2020 – 2021 | `−65%` response time · `78%` self-service rate · `4.8/5` CSAT |
+
+---
+
+# 🛠️ Technical Ecosystem
+
+### ☁️ Salesforce & Industries
 
 ![Salesforce](https://img.shields.io/badge/-Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
-![Vlocity](https://img.shields.io/badge/-Vlocity-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+![Field Service](https://img.shields.io/badge/-Field%20Service-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
 ![OmniStudio](https://img.shields.io/badge/-OmniStudio-1A73E8?style=for-the-badge&logo=salesforce&logoColor=white)
-![APEX](https://img.shields.io/badge/-APEX-0070D2?style=for-the-badge&logo=apachespark&logoColor=white)
+![Vlocity](https://img.shields.io/badge/-Vlocity%20%2F%20Comms%20Cloud-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+![Experience Cloud](https://img.shields.io/badge/-Experience%20Cloud-1589FF?style=for-the-badge&logo=salesforce&logoColor=white)
+![Data Cloud](https://img.shields.io/badge/-Data%20Cloud-00AEEF?style=for-the-badge&logo=salesforce&logoColor=white)
+![Apex](https://img.shields.io/badge/-Apex-0070D2?style=for-the-badge&logo=salesforce&logoColor=white)
 ![LWC](https://img.shields.io/badge/-LWC-1589FF?style=for-the-badge&logo=lightning&logoColor=white)
-![MuleSoft](https://img.shields.io/badge/-MuleSoft-00AEEF?style=for-the-badge&logo=mulesoft&logoColor=white)
 
-### ☁️ Cloud & DevOps
+### 🔐 Identity & Security
 
-![AWS](https://img.shields.io/badge/-AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/-Azure-0072C6?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/-Bitbucket-0747A6?style=for-the-badge&logo=bitbucket&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Okta](https://img.shields.io/badge/-Okta-007DC1?style=for-the-badge&logo=okta&logoColor=white)
+![SSO](https://img.shields.io/badge/-SSO%20%26%20JIT%20Provisioning-1F2937?style=for-the-badge&logo=auth0&logoColor=white)
+![Salesforce Security](https://img.shields.io/badge/-Salesforce%20Security-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+
+### ⚙️ DevOps, CI/CD & Observability
+
+![GitLab CI](https://img.shields.io/badge/-GitLab%20CI%2FCD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Bitbucket](https://img.shields.io/badge/-Bitbucket%20Pipelines-0747A6?style=for-the-badge&logo=bitbucket&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/-Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker%20%26%20VPS-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Grafana](https://img.shields.io/badge/-Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![SonarQube](https://img.shields.io/badge/-SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
+![Jira](https://img.shields.io/badge/-Jira%20Automation-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
-### 🧠 AI, Python & Data
+### 🧠 Multi-Cloud, Scripting & Integration
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/-Scikit%20Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-### 🎨 Design & Productivity
-
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/-Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript%20%2F%20Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Dynamics 365](https://img.shields.io/badge/-Dynamics%20365-002050?style=for-the-badge&logo=dynamics365&logoColor=white)
+![Power Platform](https://img.shields.io/badge/-Power%20Platform-742774?style=for-the-badge&logo=powerapps&logoColor=white)
+![MuleSoft](https://img.shields.io/badge/-MuleSoft-00AEEF?style=for-the-badge&logo=mulesoft&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
@@ -132,7 +171,7 @@
 
 ---
 
-# �️ Latest from My Blog
+# 📰 Latest from My Blog
 
 <sub>Auto-updated daily via GitHub Actions &nbsp;·&nbsp; 📡 <a href="https://www.coluccigiovanni.com/feed.xml">RSS Feed</a> &nbsp;·&nbsp; 🌐 <a href="https://www.coluccigiovanni.com">coluccigiovanni.com</a></sub>
 
